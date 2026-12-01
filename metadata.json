@@ -1,0 +1,6 @@
+{
+  "name": "Bumi Vanila — Ekspor Vanila Langsung dari Petani Indonesia",
+  "description": "Platform ekspor vanila Planifolia dan Tahitensis bermutu gourmet dan ekstraksi langsung dari kolektif petani mitra di Indonesia dengan ketertelusuran penuh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
